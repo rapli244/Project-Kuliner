@@ -1,0 +1,1438 @@
+DEBUG - 2026-06-30 02:05:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:05:51 --> CSRF token verified.
+DEBUG - 2026-06-30 02:05:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:05:55 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kuliner', 3306, '', 0)
+#1 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\projectpwl M6\app\Controllers\login.php(53): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#8 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\projectpwl M6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\projectpwl M6\app\Controllers\login.php(53): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#7 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\projectpwl M6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2026-06-30 02:05:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login-auth]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\login.php(53): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:06:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:06:35 --> CSRF token verified.
+DEBUG - 2026-06-30 02:06:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:06:39 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_kuliner', 3306, '', 0)
+#1 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\projectpwl M6\app\Controllers\login.php(53): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#8 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\projectpwl M6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\projectpwl M6\app\Controllers\login.php(53): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#7 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\projectpwl M6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\projectpwl M6\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2026-06-30 02:06:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login-auth]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\login.php(53): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+INFO - 2026-06-30 02:13:30 --> CSRF token verified.
+DEBUG - 2026-06-30 02:13:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:13:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:13:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:13:45 --> CSRF token verified.
+DEBUG - 2026-06-30 02:13:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:13:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:13:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:13:50 --> Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:13:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+[Method: GET, Route: kuliner]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 2 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:13:50 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 4 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:13:50 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:13:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:13:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:13:56 --> Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:13:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+[Method: GET, Route: kuliner]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 2 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:13:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 4 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:13:56 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:13:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:14:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:14:01 --> Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:14:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+[Method: GET, Route: review]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:14:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:14:01 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:14:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:14:53 --> Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:14:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+[Method: GET, Route: kuliner]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 2 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:14:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 4 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:14:53 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:15:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:15:08 --> Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:15:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+[Method: GET, Route: review]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:15:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:15:08 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:15:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:15:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:15:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:16:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:16:03 --> Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+[Method: GET, Route: kuliner]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 2 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 4 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:03 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+GROUP BY `kuliner`.`id`', [], false)
+ 5 APPPATH\Controllers\Kuliner.php(43): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:16:06 --> Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+[Method: GET, Route: review]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:06 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:16:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:16:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:16:51 --> CSRF token verified.
+DEBUG - 2026-06-30 02:16:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:16:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:16:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:16:55 --> Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = :kuliner.status:
+GROUP BY `kuliner`.`id`', [...], false)
+ 5 APPPATH\Controllers\Kuliner.php(54): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+[Method: GET, Route: kuliner]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = :kuliner.status:
+GROUP BY `kuliner`.`id`', [...], false)
+ 2 APPPATH\Controllers\Kuliner.php(54): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = :kuliner.status:
+GROUP BY `kuliner`.`id`', [...], false)
+ 4 APPPATH\Controllers\Kuliner.php(54): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:55 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = \'active\'
+GROUP BY `kuliner`.`id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `kuliner`.*, `kategori`.`nama` as `kategori_nama`, GROUP_CONCAT(DISTINCT tag.nama ORDER BY tag.nama SEPARATOR ", ") as tag_list
+FROM `kuliner`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+LEFT JOIN `kuliner_tag` ON `kuliner_tag`.`kuliner_id` = `kuliner`.`id`
+LEFT JOIN `tag` ON `tag`.`id` = `kuliner_tag`.`tag_id`
+WHERE `kuliner`.`status` = :kuliner.status:
+GROUP BY `kuliner`.`id`', [...], false)
+ 5 APPPATH\Controllers\Kuliner.php(54): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Kuliner->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kuliner))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:16:58 --> Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+[Method: GET, Route: review]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:16:58 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:17:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:17:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-30 02:17:12 --> Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:17:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+[Method: GET, Route: review]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:17:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+CRITICAL - 2026-06-30 02:17:12 --> [Caused by] mysqli_sql_exception: Unknown column 'kuliner.id_kategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `reviews`.*, `users`.`nama` as `user_name`, `kuliner`.`nama` as `kuliner_nama`, `kuliner`.`id_kategori`, `kategori`.`nama` as `kategori_nama`
+FROM `reviews`
+LEFT JOIN `users` ON `users`.`id` = `reviews`.`user_id`
+LEFT JOIN `kuliner` ON `kuliner`.`id` = `reviews`.`kuliner_id`
+LEFT JOIN `kategori` ON `kategori`.`id` = `kuliner`.`id_kategori`
+ORDER BY `reviews`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Dashboard.php(62): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Dashboard->review()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projectpwl M6\\public\\index.php')
+DEBUG - 2026-06-30 02:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:20:33 --> CSRF token verified.
+DEBUG - 2026-06-30 02:20:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:20:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:21:22 --> CSRF token verified.
+DEBUG - 2026-06-30 02:21:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:21:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:22:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:31:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:32:44 --> CSRF token verified.
+DEBUG - 2026-06-30 02:32:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:33:22 --> CSRF token verified.
+DEBUG - 2026-06-30 02:33:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:33:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:34:10 --> CSRF token verified.
+DEBUG - 2026-06-30 02:34:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:34:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:34:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:34:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:34:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:34:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:34:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:36:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:37:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-30 02:39:31 --> CSRF token verified.
+DEBUG - 2026-06-30 02:39:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-30 02:39:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
